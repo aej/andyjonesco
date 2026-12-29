@@ -41,7 +41,7 @@ export default function WorkPage() {
       <div className="mt-10 grid grid-cols-1 gap-8">
         <WorkCard>
           <Image alt="Fern" className="my-3" src={fernLogo} height={90} />
-          <h2 className="font-semibold text-gray-900">Fern Technologies · Co-founder · 2022–23</h2>
+          <h2 id="fern" className="scroll-mt-48 font-semibold text-gray-900">Fern Technologies · Co-founder · 2022–23</h2>
           <p className="leading-7 text-gray-600">
             I built the MVP for a platform that helped teams organise research
             with their customers. I worked on product discovery, sales and fundraising.

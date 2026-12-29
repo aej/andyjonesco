@@ -112,17 +112,11 @@ body:has(.portfolio) { background: radial-gradient(ellipse at 30% 25%, #10234388
 .projects .story { background: linear-gradient(120deg, #f8efd9, #e3d3b6); color: #453b31; font: 1.8rem Georgia, serif; align-content: center; gap: .65rem; }
 .story mark { background: #ffce75; color: inherit; border-radius: .2rem; padding: .08em; }
 .story span:last-child { background: #43392e; color: white; font: .8rem system-ui; padding: .35rem .7rem; border-radius: .4rem; margin-left: 7rem; }
-.projects .server { background: radial-gradient(ellipse at 20% 20%, #40315e, #201c38); font-size: clamp(.625rem, 2.7vw, .875rem); line-height: 2; }
-.server b { color: #e1b4ff; }
-.server i { color: #a7edd4; font-style: normal; }
-.server em { color: #ffce75; font-style: normal; }
+.projects .fern { background: url("/fern-logo.svg") center / 7rem auto no-repeat, linear-gradient(120deg, #e4f5ea, #bbdccd); }
 .projects .details { padding: 1.4rem 1.4rem .8rem; flex: 1; display: flex; flex-direction: column; }
 .projects p { margin-bottom: 1rem; }
 .projects .links { margin-top: auto; gap: 1rem; }
-.portfolio .founder { margin: 3rem 0 2rem; }
-.portfolio .founder p { margin-bottom: .5rem; }
-.portfolio footer { border-top: 1px solid #293345; padding-top: 1rem; }
+.portfolio footer { margin-top: 3rem; border-top: 1px solid #293345; padding-top: 1rem; }
 @media (min-width: 48rem) {
   .projects { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .projects .server { font-size: clamp(.75rem, 1.5vw, .875rem); }
 }

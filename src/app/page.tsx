@@ -11,7 +11,6 @@ export default function Home() {
         <div className="quiet-orbit" aria-hidden="true"><span /><span /><span /><span /></div>
         <nav aria-label="Main">
           <a href="/work">Work</a>
-          <a href="/articles">Writing</a>
           <a href="mailto:contact@andyjones.co">Email me ↗</a>
         </nav>
       </header>
@@ -38,26 +37,17 @@ export default function Home() {
           </div>
         </article>
         <article>
-          <div className="sample server" aria-hidden="true">
-            <pre><code><b>get</b> <i>&quot;/&quot;</i> <b>do</b>{"\n  "}send_resp(conn, <em>200</em>, <i>&quot;Hello, world!&quot;</i>){"\n"}<b>end</b></code></pre>
-          </div>
+          <div className="sample fern" aria-hidden="true" />
           <div className="details">
-            <h3>An Elixir web server</h3>
-            <p>What does it take to serve a single request? I built a small server with Plug and Bandit and documented each step through to a release.</p>
+            <h3>Fern Technologies</h3>
+            <p>I co-founded Fern and built its first product to help teams organise customer research. I also worked on discovery, sales and fundraising.</p>
             <div className="links">
-              <a href="/articles/simple-elixir-webserver">Read the guide →</a>
-              <a href="https://github.com/aej/simple-elixir-webserver">Source ↗</a>
+              <a href="/work#fern">My role at Fern →</a>
             </div>
           </div>
         </article>
       </div>
 
-      <section className="founder">
-        <h2>Previously</h2>
-        <h3>Co-founder, Fern Technologies</h3>
-        <p>I built the first version of a platform for teams running customer research. I also interviewed prospective customers and worked on sales and fundraising.</p>
-        <a href="/work">More about my work →</a>
-      </section>
       <footer>
         <a href="mailto:contact@andyjones.co">contact@andyjones.co</a>
         <a href="https://github.com/aej">GitHub ↗</a>
