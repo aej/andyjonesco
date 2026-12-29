@@ -40,8 +40,11 @@ export default function Home() {
             <circle cx="29" cy="21" r="2" />
           </svg>
           <h3>One Big Album</h3>
-          <p>Wedding guests share photos through a single invite link. The couple can download the originals and keep videos private.</p>
-          <small>Live · Invite only</small>
+          <p>Collect photos and videos from weddings, birthdays and trips. Guests can contribute through a link or QR code without an app or account.</p>
+          <div className="links">
+            <small>Live</small>
+            <a href="https://onebigalbum.com/home">Create an album ↗</a>
+          </div>
         </article>
         <article>
           <svg viewBox="0 0 48 48" aria-hidden="true">
