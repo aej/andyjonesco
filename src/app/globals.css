@@ -120,14 +120,35 @@ body:has(.portfolio, #fern) { background: radial-gradient(ellipse at 30% 35%, #1
 }
 .projects article:nth-child(2) { --light: #a2e6cf; }
 .projects article:nth-child(3) { --light: #d3b6ff; }
-.projects svg {
-  width: 2.6rem;
+.projects img {
   margin: .25rem 0 1rem;
-  fill: none;
-  stroke: var(--light);
-  stroke-width: 1.7;
-  stroke-linejoin: round;
-  filter: drop-shadow(0 0 7px var(--light));
+  border-radius: 24%;
+  box-shadow: 0 0 22px color-mix(in srgb, var(--light) 22%, transparent);
+}
+.company {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #a1c7ff33;
+  background: linear-gradient(135deg, #abcaff10, #060d2080);
+  color: #cbd5e1;
+  line-height: 1.65;
+}
+.company img {
+  width: 10rem;
+  height: 5.5rem;
+  padding: .85rem;
+  border-radius: .85rem;
+  background: white;
+  object-fit: contain;
+}
+.company img[src="/fanatics.png"] { background: #102747; border: 1px solid #ffffff24; }
+.company h2 { color: white; font-weight: 500; font-size: 1.125rem; }
+.company div > * + * { margin-top: .75rem; }
+@media (min-width: 40rem) {
+  .company { grid-template-columns: 10rem 1fr; gap: 1.75rem; }
 }
 .projects p { margin-bottom: 1rem; font-size: .96rem; }
 .projects :is(.links, small) { margin-top: auto; }
