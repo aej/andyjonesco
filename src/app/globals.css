@@ -116,7 +116,13 @@ body { margin: 0; background: #05070e; color: #eeede8; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .quiet-orbit { animation: orbit-drift 13s ease-in-out infinite; }
-  .quiet-orbit span { animation: orbit-turn 5.2s linear var(--phase) infinite; }
+  .quiet-orbit span {
+    animation: orbit-turn 5.2s linear var(--phase) infinite,
+               orbit-radius 7s ease-in-out infinite;
+  }
+  .quiet-orbit span::before {
+    animation: orbit-core 7s ease-in-out infinite;
+  }
   .quiet-orbit span::after {
     content: "";
     position: absolute;
@@ -125,6 +131,15 @@ body { margin: 0; background: #05070e; color: #eeede8; }
     mask-image: radial-gradient(circle, transparent 18px, black 23px, transparent 27px);
     opacity: .65;
   }
+}
+/* Let the trails shrink with the orbit while the lights stay bright. */
+@keyframes orbit-radius {
+  0%, 100% { scale: 1.12; }
+  50% { scale: .54; }
+}
+@keyframes orbit-core {
+  0%, 100% { scale: .9; }
+  50% { scale: 1.8; }
 }
 @keyframes orbit-turn {
   0%, 100% { opacity: .95; }
