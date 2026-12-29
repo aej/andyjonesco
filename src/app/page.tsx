@@ -2,7 +2,7 @@ import { portfolioMeta } from "./portfolio-meta";
 
 export const metadata = portfolioMeta(
   "Andy Jones · Principal Engineer at Fanatics",
-  "Real-time commerce at Fanatics, co-founder of Fern Technologies and builder of Folio, One Big Album and Glowjar."
+  "Principal Engineer at Fanatics working on distributed systems and AI-native product engineering. Independent projects include Folio, One Big Album and Glowjar."
 );
 
 export default function Home() {
@@ -18,7 +18,7 @@ export default function Home() {
 
       <section className="intro">
         <h1>Andy Jones</h1>
-        <p>I build real-time commerce systems as a Principal Engineer at Fanatics. I also build apps for things I care about, from learning Italian to sharing wedding photos.</p>
+        <p>I’m a Principal Engineer at Fanatics, building distributed systems for real-time commerce. I use AI coding agents to try out product ideas, then test the software myself.</p>
       </section>
 
       <h2>Selected projects</h2>

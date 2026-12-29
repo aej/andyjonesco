@@ -11,8 +11,8 @@ import brightBlueConsultingLogo from "../../../public/brightblue-consulting-logo
 import { portfolioMeta } from "../portfolio-meta";
 
 export const metadata = portfolioMeta(
-  "Engineering and founder experience · Andy Jones",
-  "My work at Fanatics, Fern Technologies and earlier companies in finance and technology.",
+  "Product engineering and distributed systems · Andy Jones",
+  "My engineering work at Fanatics, from real-time commerce architecture to developer automation, plus earlier work in product discovery and finance.",
   "/work"
 );
 
@@ -36,9 +36,14 @@ export default function WorkPage() {
       <section className="mt-10 space-y-4 leading-7 text-slate-300">
         <h2 className="text-2xl text-white">Fanatics</h2>
         <p>
-          I work on distributed systems for real-time commerce. My tools include
-          Elixir, Go, TypeScript and PostgreSQL. I also use AI coding agents
-          in my development workflow.
+          I help teams decide how to build real-time commerce features and
+          write the code behind them. I work with engineers on the architecture
+          of the distributed systems that support those features.
+        </p>
+        <p>
+          I use coding agents to explore implementation options and automate
+          repetitive development tasks. I review the changes, test edge cases
+          and check the result against the original product problem.
         </p>
         <ul className="text-sm leading-7">
           <li>Principal Engineer · March 2026 – present</li>
@@ -51,8 +56,10 @@ export default function WorkPage() {
           <Image alt="Fern" className="my-3 rounded-lg bg-white/95 p-3" src={fernLogo} height={90} />
           <h2 id="fern" className="scroll-mt-48 font-semibold text-white">Fern Technologies · Co-founder · 2022–23</h2>
           <p className="leading-7 text-slate-300">
-            I built the MVP for a platform that helped teams organise research
-            with their customers. I worked on product discovery, sales and fundraising.
+            We started Fern to explore how teams organise UX research.
+            I interviewed prospective customers at length to understand where
+            they struggled, built an MVP and explored fundraising.
+            The project stayed at the exploratory stage.
           </p>
         </WorkCard>
         <WorkCard>
@@ -87,8 +94,7 @@ export default function WorkPage() {
             height={90}
           />
           <p className="leading-7 text-slate-300">
-            Predictive modelling and data science consultancy to help optimise
-            spend and improve ROI
+            A consultancy helping companies evaluate their marketing spend.
           </p>
         </WorkCard>
       </div>
