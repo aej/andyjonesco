@@ -23,13 +23,28 @@ function WorkCard({ children }: { children: React.ReactNode }) {
 export default function WorkPage() {
   return (
     <>
-      <PageHeader title="Work and Projects" />
+      <a className="text-blue-200 hover:underline" href="/">← Andy Jones</a>
+      <PageHeader title="Work and projects" />
+      <section className="mt-10 space-y-4 leading-7 text-slate-300">
+        <h2 className="text-2xl text-white">Fanatics</h2>
+        <p>
+          I work on distributed systems for real-time commerce. My tools include
+          Elixir, Go, TypeScript and PostgreSQL. I also use AI coding agents
+          in my development workflow.
+        </p>
+        <ul className="text-sm leading-7">
+          <li>Principal Engineer · March 2026 – present</li>
+          <li>Senior Staff Software Engineer · November 2024 – February 2026</li>
+          <li>Contractor · September 2023 – November 2024</li>
+        </ul>
+      </section>
       <div className="mt-10 grid grid-cols-1 gap-8">
         <WorkCard>
           <Image alt="Fern" className="my-3" src={fernLogo} height={90} />
+          <h2 className="font-semibold text-gray-900">Fern Technologies · Co-founder · 2022–23</h2>
           <p className="leading-7 text-gray-600">
-            User research made easy. A UX research ops platform that helps
-            companies to be more productive doing research with their customers
+            I built the MVP for a platform that helped teams organise research
+            with their customers. I worked on product discovery, sales and fundraising.
           </p>
         </WorkCard>
         <WorkCard>
