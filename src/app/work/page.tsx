@@ -8,9 +8,17 @@ import growthStreetLogo from "../../../public/growth-street-logo.png";
 import letoLogo from "../../../public/leto-logo.webp";
 import brightBlueConsultingLogo from "../../../public/brightblue-consulting-logo.jpeg";
 
+import { portfolioMeta } from "../portfolio-meta";
+
+export const metadata = portfolioMeta(
+  "Engineering and founder experience · Andy Jones",
+  "My work at Fanatics, Fern Technologies and earlier companies in finance and technology.",
+  "/work"
+);
+
 function WorkCard({ children }: { children: React.ReactNode }) {
   return (
-    <div className="rounded-xl border bg-white dark:bg-white shadow">
+    <div className="rounded-xl border border-blue-200/20 bg-blue-950/25">
       <div className="p-6">
         <div className="flex place-content-center">
           <div className="flex flex-col items-center space-y-4">{children}</div>
@@ -40,35 +48,35 @@ export default function WorkPage() {
       </section>
       <div className="mt-10 grid grid-cols-1 gap-8">
         <WorkCard>
-          <Image alt="Fern" className="my-3" src={fernLogo} height={90} />
-          <h2 id="fern" className="scroll-mt-48 font-semibold text-gray-900">Fern Technologies · Co-founder · 2022–23</h2>
-          <p className="leading-7 text-gray-600">
+          <Image alt="Fern" className="my-3 rounded-lg bg-white/95 p-3" src={fernLogo} height={90} />
+          <h2 id="fern" className="scroll-mt-48 font-semibold text-white">Fern Technologies · Co-founder · 2022–23</h2>
+          <p className="leading-7 text-slate-300">
             I built the MVP for a platform that helped teams organise research
             with their customers. I worked on product discovery, sales and fundraising.
           </p>
         </WorkCard>
         <WorkCard>
-          <Image alt="Coconut" className="my-3" src={coconutLogo} height={50} />
-          <p className="leading-7 text-gray-600">
+          <Image alt="Coconut" className="my-3 rounded-lg bg-white/95 p-3" src={coconutLogo} height={50} />
+          <p className="leading-7 text-slate-300">
             An accounting and tax platform for freelancers and self-employed
           </p>
         </WorkCard>
         <WorkCard>
           <Image alt="vimr" src={vimrLogo} height={130} />
-          <p className="leading-7 text-gray-600">
+          <p className="leading-7 text-slate-300">
             A cash-management solution for businesses wanting to unlock higher
             credit limits through smarter insights
           </p>
         </WorkCard>
         <WorkCard>
           <Image alt="Growth Street" src={growthStreetLogo} height={90} />
-          <p className="leading-7 text-gray-600">
+          <p className="leading-7 text-slate-300">
             Fast and flexible overdrafts for growing businesses
           </p>
         </WorkCard>
         <WorkCard>
           <Image alt="Leto" src={letoLogo} height={90} />
-          <p className="leading-7 text-gray-600">
+          <p className="leading-7 text-slate-300">
             Startup studio building innovative technology products
           </p>
         </WorkCard>
@@ -78,7 +86,7 @@ export default function WorkPage() {
             src={brightBlueConsultingLogo}
             height={90}
           />
-          <p className="leading-7 text-gray-600">
+          <p className="leading-7 text-slate-300">
             Predictive modelling and data science consultancy to help optimise
             spend and improve ROI
           </p>
