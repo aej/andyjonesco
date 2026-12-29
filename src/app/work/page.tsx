@@ -1,71 +1,82 @@
 import PageHeader from "@/components/page-header";
-import Image from "next/image";
+import { portfolioMeta } from "../portfolio-meta";
 
-import fernLogo from "../../../public/fern-logo.svg";
-import coconutLogo from "../../../public/coconut-logo.svg";
-import vimrLogo from "../../../public/vimr-logo.webp";
-import growthStreetLogo from "../../../public/growth-street-logo.png";
-import letoLogo from "../../../public/leto-logo.webp";
-import brightBlueConsultingLogo from "../../../public/brightblue-consulting-logo.jpeg";
+export const metadata = portfolioMeta(
+  "Product engineering and distributed systems · Andy Jones",
+  "My engineering work at Fanatics, from real-time commerce architecture to developer automation, plus earlier work in product discovery and finance.",
+  "/work"
+);
 
-function WorkCard({ children }: { children: React.ReactNode }) {
+function WorkCard({ name, logo, children }: {
+  name: string;
+  logo: string;
+  children: React.ReactNode;
+}) {
   return (
-    <div className="rounded-xl border bg-white dark:bg-white shadow">
-      <div className="p-6">
-        <div className="flex place-content-center">
-          <div className="flex flex-col items-center space-y-4">{children}</div>
-        </div>
-      </div>
-    </div>
+    <section className="company">
+      <img src={logo} alt={name} width="160" height="88" />
+      <div>{children}</div>
+    </section>
   );
 }
 
 export default function WorkPage() {
   return (
     <>
-      <PageHeader title="Work and Projects" />
-      <div className="mt-10 grid grid-cols-1 gap-8">
-        <WorkCard>
-          <Image alt="Fern" className="my-3" src={fernLogo} height={90} />
-          <p className="leading-7 text-gray-600">
-            User research made easy. A UX research ops platform that helps
-            companies to be more productive doing research with their customers
+      <a className="text-blue-200 hover:underline" href="/">← Andy Jones</a>
+      <PageHeader title="Work and projects" />
+      <div className="mt-10 grid gap-5">
+        <WorkCard name="Fanatics" logo="/fanatics.png">
+          <h2>Fanatics</h2>
+          <p>
+            I help teams decide how to build real-time commerce features and
+            write the code behind them. I work with engineers on the architecture
+            of the distributed systems that support those features.
+          </p>
+          <p>
+            I use coding agents to explore implementation options and automate
+            repetitive development tasks. I review the changes, test edge cases
+            and check the result against the original product problem.
+          </p>
+          <ul className="text-sm leading-7">
+            <li>Principal Engineer · March 2026 – present</li>
+            <li>Senior Staff Software Engineer · November 2024 – February 2026</li>
+            <li>Contractor · September 2023 – November 2024</li>
+          </ul>
+        </WorkCard>
+        <WorkCard name="Fern" logo="/fern-logo.svg">
+          <h2 id="fern">Fern Technologies · Co-founder · 2022–23</h2>
+          <p>
+            We started Fern to explore how teams organise UX research.
+            I interviewed prospective customers at length to understand where
+            they struggled, built an MVP and explored fundraising.
+            The project stayed at the exploratory stage.
           </p>
         </WorkCard>
-        <WorkCard>
-          <Image alt="Coconut" className="my-3" src={coconutLogo} height={50} />
-          <p className="leading-7 text-gray-600">
+        <WorkCard name="Coconut" logo="/coconut-logo.svg">
+          <p>
             An accounting and tax platform for freelancers and self-employed
           </p>
         </WorkCard>
-        <WorkCard>
-          <Image alt="vimr" src={vimrLogo} height={130} />
-          <p className="leading-7 text-gray-600">
+        <WorkCard name="Vimr" logo="/vimr-logo.webp">
+          <p>
             A cash-management solution for businesses wanting to unlock higher
             credit limits through smarter insights
           </p>
         </WorkCard>
-        <WorkCard>
-          <Image alt="Growth Street" src={growthStreetLogo} height={90} />
-          <p className="leading-7 text-gray-600">
+        <WorkCard name="Growth Street" logo="/growth-street-logo.png">
+          <p>
             Fast and flexible overdrafts for growing businesses
           </p>
         </WorkCard>
-        <WorkCard>
-          <Image alt="Leto" src={letoLogo} height={90} />
-          <p className="leading-7 text-gray-600">
+        <WorkCard name="Leto" logo="/leto-logo.webp">
+          <p>
             Startup studio building innovative technology products
           </p>
         </WorkCard>
-        <WorkCard>
-          <Image
-            alt="Brightblue Consulting"
-            src={brightBlueConsultingLogo}
-            height={90}
-          />
-          <p className="leading-7 text-gray-600">
-            Predictive modelling and data science consultancy to help optimise
-            spend and improve ROI
+        <WorkCard name="Brightblue Consulting" logo="/brightblue-consulting-logo.jpeg">
+          <p>
+            A consultancy helping companies evaluate their marketing spend.
           </p>
         </WorkCard>
       </div>
