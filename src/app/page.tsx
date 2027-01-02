@@ -45,7 +45,10 @@ export default function Home() {
           <img src="/glowjar.png" alt="" width="56" height="56" />
           <h3>Glowjar</h3>
           <p>Save one good moment each day, alone or with friends. Open the jar on New Year’s Eve to read the year back together.</p>
-          <small>iOS · In testing</small>
+          <div className="links">
+            <a href="https://apps.apple.com/gb/app/glowjar/id6852727275" aria-label="Glowjar on the App Store">App Store ↗</a>
+            <a href="https://glowjar-app.aejones89.workers.dev/" aria-label="Glowjar support">Support ↗</a>
+          </div>
         </article>
       </div>
 
