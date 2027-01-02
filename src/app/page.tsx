@@ -18,7 +18,7 @@ export default function Home() {
 
       <section className="intro">
         <h1>Andy Jones</h1>
-        <p>I’m a Principal Engineer at Fanatics, building distributed systems for real-time commerce. I use AI coding agents to try out product ideas, then test the software myself.</p>
+        <p>I’m a software engineer who loves building things. Lately, I’ve been exploring how AI coding agents can help me turn ideas into working software.</p>
       </section>
 
       <h2>Selected projects</h2>
