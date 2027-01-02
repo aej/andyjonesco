@@ -1,5 +1,14 @@
+import { JsonLd } from "@/components/json-ld";
 import PageHeader from "@/components/page-header";
-import { allArticles } from "contentlayer/generated";
+import { getSortedArticles } from "@/lib/markdown";
+import { SITE_PROFILE, SITE_URL, canonicalUrl } from "@/lib/site-data";
+import { portfolioMeta } from "../portfolio-meta";
+
+export const metadata = portfolioMeta(
+  "Articles · Andy Jones",
+  "Technical writing by Andy Jones on Elixir, AWS, Terraform, React, and software engineering.",
+  "/articles"
+);
 
 type ArticleProps = {
   title: string;
@@ -7,9 +16,27 @@ type ArticleProps = {
   href: string;
 };
 
-const sortedArticles = allArticles.sort((a, b) => {
-  return new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime();
-});
+const sortedArticles = getSortedArticles();
+
+const articlesJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Blog",
+  url: canonicalUrl("/articles"),
+  name: `Articles · ${SITE_PROFILE.name}`,
+  author: {
+    "@type": "Person",
+    "@id": `${SITE_URL}/#person`,
+    name: SITE_PROFILE.name,
+    url: SITE_URL,
+  },
+  blogPost: sortedArticles.map((article) => ({
+    "@type": "BlogPosting",
+    headline: article.title,
+    description: article.summary,
+    datePublished: article.publishedAt,
+    url: canonicalUrl(`/articles/${article.slug}`),
+  })),
+};
 
 function Article(props: ArticleProps) {
   return (
@@ -28,11 +55,12 @@ function Article(props: ArticleProps) {
 export default function Page() {
   return (
     <>
+      <JsonLd data={articlesJsonLd} />
       <PageHeader title="Articles" />
       <div className="mt-16 space-y-10">
-        {sortedArticles.map((article, index) => (
+        {sortedArticles.map((article) => (
           <Article
-            key={index}
+            key={article.slug}
             title={article.title}
             subtitle={article.summary}
             href={`/articles/${article.slug}`}
